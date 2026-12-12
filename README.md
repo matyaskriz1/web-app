@@ -32,3 +32,7 @@ Pro produkční nasazení nastav stejné proměnné `VITE_SHEET_*` v hostingu p�
 - `src/storage.ts` je tenká abstrakce úložiště (teď localStorage) – v mobilu vyměnit za AsyncStorage nebo backend.
 - Dnes už jde appku „Přidat na plochu“ (manifest). Pro nativní balení lze použít Capacitor nad tímto buildem.
 - Mapa: Leaflet + OpenStreetMap dlaždice (pro vyšší provoz zvaž vlastního poskytovatele dlaždic).
+
+## Nasazení (GitHub Pages)
+Workflow `.github/workflows/pages.yml` při každém pushi spustí testy, build a nasadí web. Jednorázově: Settings → Pages → Source: **GitHub Actions**.
+Google Sheet připojíš v Settings → Secrets and variables → Actions → **Variables**: `VITE_SHEET_ID` (a případně `VITE_SHEET_TAB_CAFES`, `VITE_SHEET_TAB_MENU`).
