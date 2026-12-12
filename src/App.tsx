@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import cafesJson from './data/cafes.json';
+import { useCafes } from './useCafes';
 import type { Cafe, Filters } from './domain/types';
 import { emptyFilters } from './domain/types';
 import { activeFilterCount, filterCafes, roastersOf } from './domain/filter';
@@ -11,17 +11,17 @@ import { FilterPanel } from './components/FilterPanel';
 import { CafeDetail } from './components/CafeDetail';
 import { Photo, Price, Stars } from './components/bits';
 
-const cafes = cafesJson as unknown as Cafe[];
-const allRoasters = [...new Set(cafes.flatMap(roastersOf))].sort();
 
 export default function App() {
+  const { cafes, source, loading, error, warnings, updatedAt, reload } = useCafes();
+  const allRoasters = useMemo(() => [...new Set(cafes.flatMap(roastersOf))].sort(), [cafes]);
   const { data: user, update } = useUserData();
   const [f, setF] = useState<Filters>(emptyFilters);
   const [selected, setSelected] = useState<string>();
   const [showFilters, setShowFilters] = useState(false);
   const [view, setView] = useState<'map' | 'list'>('map'); // jen mobil
 
-  const shown = useMemo(() => filterCafes(cafes, f, user), [f, user]);
+  const shown = useMemo(() => filterCafes(cafes, f, user), [cafes, f, user]);
   const cafe = cafes.find((c) => c.id === selected);
   const n = activeFilterCount(f);
 
@@ -35,6 +35,14 @@ export default function App() {
             <button className={`filterbtn ${n ? 'has' : ''}`} onClick={() => setShowFilters(true)}>Filtry{n ? ` · ${n}` : ''}</button>
           </div>
         </header>
+        <div className={`status ${error ? 'err' : ''}`}>
+          <span>
+            {loading ? 'Načítám data…' : source === 'sheet' ? `Google Sheet · ${updatedAt ? new Date(updatedAt).toLocaleTimeString('cs') : ''}` : source === 'cache' ? 'Data z paměti (offline)' : 'Ukázková data'}
+            {error && ` · ${error}`}{warnings.length > 0 && ` · ${warnings.length} varování v tabulce`}
+          </span>
+          <button className="link" onClick={reload} disabled={loading}>Obnovit</button>
+        </div>
+        {warnings.length > 0 && <details className="warn"><summary>Zobrazit varování</summary><ul>{warnings.map((w, i) => <li key={i}>{w}</li>)}</ul></details>}
         <ul className="list">
           {shown.map((c) => {
             const u = user[c.id] ?? {};

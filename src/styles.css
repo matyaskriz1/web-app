@@ -60,3 +60,6 @@ textarea{width:100%;margin-top:10px;padding:10px;border:1px solid var(--line);bo
   .sheet{left:0;right:0;top:auto;bottom:0;width:auto;max-width:none;height:82%;border-radius:20px 20px 0 0;box-shadow:0 -6px 30px #0004}
   .modal{align-items:flex-end}.modal-in{border-radius:20px 20px 0 0;max-height:92vh}
 }
+.status{display:flex;justify-content:space-between;gap:8px;padding:0 16px 6px;font-size:12px;color:var(--mut)}.status.err{color:var(--no)}
+.warn{padding:0 16px 6px;font-size:12px;color:var(--no)}.warn ul{margin:4px 0;padding-left:18px}
+.view-map .status,.view-map .warn{display:none}
