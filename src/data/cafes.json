@@ -1,0 +1,835 @@
+[
+ {
+  "id": "demo-1",
+  "name": "Demo Kavárna Náměstí",
+  "lat": 49.1951,
+  "lng": 16.6086,
+  "address": "Demo 1, Brno-střed",
+  "type": "specialty",
+  "priceLevel": 3,
+  "hours": {
+   "mon": [
+    "08:00",
+    "18:00"
+   ],
+   "tue": [
+    "08:00",
+    "18:00"
+   ],
+   "wed": [
+    "08:00",
+    "18:00"
+   ],
+   "thu": [
+    "08:00",
+    "18:00"
+   ],
+   "fri": [
+    "08:00",
+    "18:00"
+   ],
+   "sat": [
+    "09:00",
+    "18:00"
+   ],
+   "sun": [
+    "09:00",
+    "16:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 65,
+    "roaster": "Doubleshot"
+   },
+   {
+    "name": "Flat white",
+    "kind": "flat_white",
+    "price": 85,
+    "roaster": "Doubleshot"
+   },
+   {
+    "name": "V60",
+    "kind": "filter",
+    "price": 95,
+    "roaster": "Industra"
+   },
+   {
+    "name": "Espresso bez kofeinu",
+    "kind": "espresso",
+    "price": 70,
+    "roaster": "Doubleshot",
+    "decaf": true
+   }
+  ],
+  "milks": [
+   "oat",
+   "soy",
+   "almond",
+   "cow"
+  ],
+  "description": "Ukázková výběrová kavárna v centru."
+ },
+ {
+  "id": "demo-2",
+  "name": "Demo Pražírna u Svratky",
+  "lat": 49.2025,
+  "lng": 16.6008,
+  "address": "Demo 2, Brno-sever",
+  "type": "specialty",
+  "priceLevel": 2,
+  "hours": {
+   "mon": [
+    "07:30",
+    "17:00"
+   ],
+   "tue": [
+    "07:30",
+    "17:00"
+   ],
+   "wed": [
+    "07:30",
+    "17:00"
+   ],
+   "thu": [
+    "07:30",
+    "17:00"
+   ],
+   "fri": [
+    "07:30",
+    "17:00"
+   ],
+   "sat": [
+    "09:00",
+    "15:00"
+   ],
+   "sun": null
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 60,
+    "roaster": "Industra"
+   },
+   {
+    "name": "Cappuccino",
+    "kind": "cappuccino",
+    "price": 75,
+    "roaster": "Industra"
+   },
+   {
+    "name": "Cold brew",
+    "kind": "cold_brew",
+    "price": 90,
+    "roaster": "Industra"
+   },
+   {
+    "name": "Americano",
+    "kind": "americano",
+    "price": 65,
+    "roaster": "Industra"
+   }
+  ],
+  "milks": [
+   "oat",
+   "cow",
+   "lactose_free"
+  ],
+  "description": "Vlastní pražírna, malý podnik."
+ },
+ {
+  "id": "demo-3",
+  "name": "Demo Café Klasik",
+  "lat": 49.1923,
+  "lng": 16.6112,
+  "address": "Demo 3, Brno-střed",
+  "type": "classic",
+  "priceLevel": 2,
+  "hours": {
+   "mon": [
+    "08:00",
+    "21:00"
+   ],
+   "tue": [
+    "08:00",
+    "21:00"
+   ],
+   "wed": [
+    "08:00",
+    "21:00"
+   ],
+   "thu": [
+    "08:00",
+    "21:00"
+   ],
+   "fri": [
+    "08:00",
+    "21:00"
+   ],
+   "sat": [
+    "09:00",
+    "21:00"
+   ],
+   "sun": [
+    "10:00",
+    "20:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 55,
+    "roaster": "Lavazza"
+   },
+   {
+    "name": "Cappuccino",
+    "kind": "cappuccino",
+    "price": 72,
+    "roaster": "Lavazza"
+   },
+   {
+    "name": "Latte",
+    "kind": "latte",
+    "price": 78,
+    "roaster": "Lavazza"
+   },
+   {
+    "name": "Káva bez kofeinu",
+    "kind": "americano",
+    "price": 60,
+    "roaster": "Lavazza",
+    "decaf": true
+   }
+  ],
+  "milks": [
+   "cow",
+   "soy",
+   "lactose_free"
+  ],
+  "description": "Tradiční kavárna s dortíky."
+ },
+ {
+  "id": "demo-4",
+  "name": "Demo Cukrárna Zelný",
+  "lat": 49.1939,
+  "lng": 16.6073,
+  "address": "Demo 4, Brno-střed",
+  "type": "patisserie",
+  "priceLevel": 1,
+  "hours": {
+   "mon": [
+    "10:00",
+    "19:00"
+   ],
+   "tue": [
+    "10:00",
+    "19:00"
+   ],
+   "wed": [
+    "10:00",
+    "19:00"
+   ],
+   "thu": [
+    "10:00",
+    "19:00"
+   ],
+   "fri": [
+    "10:00",
+    "19:00"
+   ],
+   "sat": [
+    "10:00",
+    "19:00"
+   ],
+   "sun": [
+    "10:00",
+    "18:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 50,
+    "roaster": "Illy"
+   },
+   {
+    "name": "Cappuccino",
+    "kind": "cappuccino",
+    "price": 65,
+    "roaster": "Illy"
+   },
+   {
+    "name": "Latte",
+    "kind": "latte",
+    "price": 68,
+    "roaster": "Illy"
+   }
+  ],
+  "milks": [
+   "cow",
+   "lactose_free"
+  ],
+  "description": "Zákusky a zmrzlina."
+ },
+ {
+  "id": "demo-5",
+  "name": "Demo Bistro Cejl",
+  "lat": 49.1985,
+  "lng": 16.6289,
+  "address": "Demo 5, Zábrdovice",
+  "type": "bistro",
+  "priceLevel": 2,
+  "hours": {
+   "mon": [
+    "09:00",
+    "22:00"
+   ],
+   "tue": [
+    "09:00",
+    "22:00"
+   ],
+   "wed": [
+    "09:00",
+    "22:00"
+   ],
+   "thu": [
+    "09:00",
+    "22:00"
+   ],
+   "fri": [
+    "09:00",
+    "22:00"
+   ],
+   "sat": [
+    "10:00",
+    "23:00"
+   ],
+   "sun": [
+    "10:00",
+    "20:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 58,
+    "roaster": "Doubleshot"
+   },
+   {
+    "name": "Flat white",
+    "kind": "flat_white",
+    "price": 80,
+    "roaster": "Doubleshot"
+   },
+   {
+    "name": "Filtr",
+    "kind": "filter",
+    "price": 70,
+    "roaster": "Doubleshot"
+   },
+   {
+    "name": "Decaf espresso",
+    "kind": "espresso",
+    "price": 65,
+    "roaster": "Doubleshot",
+    "decaf": true
+   }
+  ],
+  "milks": [
+   "oat",
+   "cow",
+   "soy",
+   "coconut"
+  ],
+  "description": "Snídaně a obědy, večer víno."
+ },
+ {
+  "id": "demo-6",
+  "name": "Demo Řetězec Vaňkovka",
+  "lat": 49.1888,
+  "lng": 16.6137,
+  "address": "Demo 6, Brno-jih",
+  "type": "chain",
+  "priceLevel": 2,
+  "hours": {
+   "mon": [
+    "08:00",
+    "21:00"
+   ],
+   "tue": [
+    "08:00",
+    "21:00"
+   ],
+   "wed": [
+    "08:00",
+    "21:00"
+   ],
+   "thu": [
+    "08:00",
+    "21:00"
+   ],
+   "fri": [
+    "08:00",
+    "21:00"
+   ],
+   "sat": [
+    "09:00",
+    "21:00"
+   ],
+   "sun": [
+    "09:00",
+    "21:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 59,
+    "roaster": "Costa"
+   },
+   {
+    "name": "Latte",
+    "kind": "latte",
+    "price": 89,
+    "roaster": "Costa"
+   },
+   {
+    "name": "Flat white",
+    "kind": "flat_white",
+    "price": 89,
+    "roaster": "Costa"
+   },
+   {
+    "name": "Americano",
+    "kind": "americano",
+    "price": 65,
+    "roaster": "Costa"
+   },
+   {
+    "name": "Decaf latte",
+    "kind": "latte",
+    "price": 95,
+    "roaster": "Costa",
+    "decaf": true
+   }
+  ],
+  "milks": [
+   "cow",
+   "oat",
+   "soy",
+   "almond",
+   "coconut",
+   "lactose_free"
+  ],
+  "description": "Pobočka řetězce v obchodním centru."
+ },
+ {
+  "id": "demo-7",
+  "name": "Demo Mikropražírna Královo Pole",
+  "lat": 49.2299,
+  "lng": 16.5946,
+  "address": "Demo 7, Královo Pole",
+  "type": "specialty",
+  "priceLevel": 3,
+  "hours": {
+   "mon": [
+    "08:00",
+    "16:00"
+   ],
+   "tue": [
+    "08:00",
+    "16:00"
+   ],
+   "wed": [
+    "08:00",
+    "16:00"
+   ],
+   "thu": [
+    "08:00",
+    "16:00"
+   ],
+   "fri": [
+    "08:00",
+    "16:00"
+   ],
+   "sat": [
+    "09:00",
+    "14:00"
+   ],
+   "sun": null
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 70,
+    "roaster": "Kafe Lab"
+   },
+   {
+    "name": "Filtr",
+    "kind": "filter",
+    "price": 100,
+    "roaster": "Kafe Lab"
+   },
+   {
+    "name": "Cold brew",
+    "kind": "cold_brew",
+    "price": 95,
+    "roaster": "Kafe Lab"
+   }
+  ],
+  "milks": [
+   "oat",
+   "almond"
+  ],
+  "description": "Špičková zrna, žádné mléčné sirupy."
+ },
+ {
+  "id": "demo-8",
+  "name": "Demo Kavárna Lužánky",
+  "lat": 49.2046,
+  "lng": 16.6195,
+  "address": "Demo 8, Brno-sever",
+  "type": "classic",
+  "priceLevel": 1,
+  "hours": {
+   "mon": [
+    "09:00",
+    "20:00"
+   ],
+   "tue": [
+    "09:00",
+    "20:00"
+   ],
+   "wed": [
+    "09:00",
+    "20:00"
+   ],
+   "thu": [
+    "09:00",
+    "20:00"
+   ],
+   "fri": [
+    "09:00",
+    "20:00"
+   ],
+   "sat": [
+    "09:00",
+    "20:00"
+   ],
+   "sun": [
+    "09:00",
+    "20:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 45,
+    "roaster": "Ethiopia Roast"
+   },
+   {
+    "name": "Cappuccino",
+    "kind": "cappuccino",
+    "price": 62,
+    "roaster": "Ethiopia Roast"
+   },
+   {
+    "name": "Americano",
+    "kind": "americano",
+    "price": 52,
+    "roaster": "Ethiopia Roast"
+   }
+  ],
+  "milks": [
+   "cow",
+   "oat"
+  ],
+  "description": "U parku, s venkovní zahrádkou."
+ },
+ {
+  "id": "demo-9",
+  "name": "Demo Noční kavárna",
+  "lat": 49.1967,
+  "lng": 16.6049,
+  "address": "Demo 9, Brno-střed",
+  "type": "classic",
+  "priceLevel": 2,
+  "hours": {
+   "mon": [
+    "16:00",
+    "02:00"
+   ],
+   "tue": [
+    "16:00",
+    "02:00"
+   ],
+   "wed": [
+    "16:00",
+    "02:00"
+   ],
+   "thu": [
+    "16:00",
+    "02:00"
+   ],
+   "fri": [
+    "16:00",
+    "02:00"
+   ],
+   "sat": [
+    "16:00",
+    "03:00"
+   ],
+   "sun": [
+    "16:00",
+    "00:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 60,
+    "roaster": "Lavazza"
+   },
+   {
+    "name": "Irish coffee",
+    "kind": "other",
+    "price": 110,
+    "roaster": "Lavazza"
+   },
+   {
+    "name": "Decaf cappuccino",
+    "kind": "cappuccino",
+    "price": 78,
+    "roaster": "Lavazza",
+    "decaf": true
+   }
+  ],
+  "milks": [
+   "cow",
+   "soy",
+   "oat"
+  ],
+  "description": "Otevřeno do noci."
+ },
+ {
+  "id": "demo-10",
+  "name": "Demo Bistro Kounicova",
+  "lat": 49.2064,
+  "lng": 16.5985,
+  "address": "Demo 10, Brno-střed",
+  "type": "bistro",
+  "priceLevel": 3,
+  "hours": {
+   "mon": [
+    "08:00",
+    "17:00"
+   ],
+   "tue": [
+    "08:00",
+    "17:00"
+   ],
+   "wed": [
+    "08:00",
+    "17:00"
+   ],
+   "thu": [
+    "08:00",
+    "17:00"
+   ],
+   "fri": [
+    "08:00",
+    "17:00"
+   ],
+   "sat": [
+    "09:00",
+    "17:00"
+   ],
+   "sun": [
+    "09:00",
+    "15:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Flat white",
+    "kind": "flat_white",
+    "price": 90,
+    "roaster": "Industra"
+   },
+   {
+    "name": "Filtr",
+    "kind": "filter",
+    "price": 85,
+    "roaster": "Industra"
+   },
+   {
+    "name": "Espresso bez kofeinu",
+    "kind": "espresso",
+    "price": 75,
+    "roaster": "Industra",
+    "decaf": true
+   }
+  ],
+  "milks": [
+   "oat",
+   "soy",
+   "almond",
+   "coconut",
+   "cow"
+  ],
+  "description": "Brunch a výběrová káva."
+ },
+ {
+  "id": "demo-11",
+  "name": "Demo Cukrárna Údolní",
+  "lat": 49.1999,
+  "lng": 16.5997,
+  "address": "Demo 11, Brno-střed",
+  "type": "patisserie",
+  "priceLevel": 2,
+  "hours": {
+   "mon": [
+    "09:00",
+    "18:00"
+   ],
+   "tue": [
+    "09:00",
+    "18:00"
+   ],
+   "wed": [
+    "09:00",
+    "18:00"
+   ],
+   "thu": [
+    "09:00",
+    "18:00"
+   ],
+   "fri": [
+    "09:00",
+    "18:00"
+   ],
+   "sat": [
+    "09:00",
+    "18:00"
+   ],
+   "sun": [
+    "10:00",
+    "17:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 55,
+    "roaster": "Illy"
+   },
+   {
+    "name": "Latte",
+    "kind": "latte",
+    "price": 75,
+    "roaster": "Illy"
+   },
+   {
+    "name": "Káva bez kofeinu",
+    "kind": "americano",
+    "price": 60,
+    "roaster": "Illy",
+    "decaf": true
+   }
+  ],
+  "milks": [
+   "cow",
+   "lactose_free",
+   "oat"
+  ],
+  "description": "Domácí dorty."
+ },
+ {
+  "id": "demo-12",
+  "name": "Demo Řetězec Hlavní nádraží",
+  "lat": 49.1906,
+  "lng": 16.6129,
+  "address": "Demo 12, Brno-střed",
+  "type": "chain",
+  "priceLevel": 1,
+  "hours": {
+   "mon": [
+    "06:00",
+    "22:00"
+   ],
+   "tue": [
+    "06:00",
+    "22:00"
+   ],
+   "wed": [
+    "06:00",
+    "22:00"
+   ],
+   "thu": [
+    "06:00",
+    "22:00"
+   ],
+   "fri": [
+    "06:00",
+    "22:00"
+   ],
+   "sat": [
+    "07:00",
+    "22:00"
+   ],
+   "sun": [
+    "07:00",
+    "22:00"
+   ]
+  },
+  "photos": [],
+  "coffees": [
+   {
+    "name": "Espresso",
+    "kind": "espresso",
+    "price": 49,
+    "roaster": "Starbucks"
+   },
+   {
+    "name": "Latte",
+    "kind": "latte",
+    "price": 85,
+    "roaster": "Starbucks"
+   },
+   {
+    "name": "Americano",
+    "kind": "americano",
+    "price": 60,
+    "roaster": "Starbucks"
+   }
+  ],
+  "milks": [
+   "cow",
+   "oat",
+   "soy"
+  ],
+  "description": "Rychlá káva na cestu."
+ }
+]
