@@ -35,4 +35,4 @@ Pro produkční nasazení nastav stejné proměnné `VITE_SHEET_*` v hostingu p�
 
 ## Nasazení (GitHub Pages)
 Workflow `.github/workflows/pages.yml` při každém pushi spustí testy, build a nasadí web. Jednorázově: Settings → Pages → Source: **GitHub Actions**.
-Google Sheet připojíš v Settings → Secrets and variables → Actions → **Variables**: `VITE_SHEET_ID` (a případně `VITE_SHEET_TAB_CAFES`, `VITE_SHEET_TAB_MENU`).
+Google Sheet pro nasazený web je nastaven v `.env.production` (`VITE_SHEET_ID`, případně `VITE_SHEET_TAB_CAFES` a `VITE_SHEET_TAB_MENU`).

@@ -20,11 +20,6 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
-        env:
-          # volitelné: Settings → Secrets and variables → Actions → Variables
-          VITE_SHEET_ID: ${{ vars.VITE_SHEET_ID }}
-          VITE_SHEET_TAB_CAFES: ${{ vars.VITE_SHEET_TAB_CAFES }}
-          VITE_SHEET_TAB_MENU: ${{ vars.VITE_SHEET_TAB_MENU }}
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:
